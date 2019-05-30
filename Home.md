@@ -15,8 +15,13 @@ HbaseGUI可视化工具，通过Hbase-client直接操作Hbase。提供可视化�
 
 # 架构图
 ![](https://github.com/914245697/HbaseGUI/blob/master/README_IMAGE/invok-flow.png)
+* 工程分为三部分组成：`HBaseGUI`Swing主程序，`Hbase-adapter-interface`适配器接口层和`Hbase-adapter`适配器
+* `HBaseGUI`Swing主程序完成GUI层全部功能实现
+* `Hbase-adapter-interface`适配器接口层被上下层依赖，`HBaseGUI`通过依赖它获取访问Hbase标准接口
+* `HBaseGUI`通过集成[JCL](https://github.com/kamranzafar/JCL/)实现HbaseClient&适配器多版本热切换功能
+* `Hbase-adapter`适配器实现了`Hbase-adapter-interface`全部接口，除公共实体外，其中包括`FilterFactoryInterface`和`HbaseAdapterInterface`关键接口
 
-# 软件图文说明
+# 软件图文介绍
 
 ![](https://github.com/914245697/HbaseGUI/blob/master/README_IMAGE/login.png)
 
