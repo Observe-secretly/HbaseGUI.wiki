@@ -13,6 +13,9 @@ HbaseGUI可视化工具，通过Hbase-client直接操作Hbase。提供可视化�
 * 支持版本热切换功能。即：不重启GUI程序的情况下，动态切换不同版本的Hbase数据库
 * 原生支持黑暗主题（致谢Jmeter）
 
+# 架构图
+![](https://github.com/914245697/HbaseGUI/blob/master/README_IMAGE/invok-flow.png)
+
 # 软件图文说明
 
 ![](https://github.com/914245697/HbaseGUI/blob/master/README_IMAGE/login.png)
