@@ -29,7 +29,7 @@ HbaseGUI可视化工具，通过Hbase-client直接操作Hbase。提供可视化�
 ```
 Hbase-GUI
   |---> bin     OSX/Linux 执行bash bin/start.sh启动。Window双击start.bat启动
-  |---> conf    remote-driver.properties配置适配器地址。并且程序运行时根据名称去mvnrepository.com下载Hbase-client以及依赖
+  |---> conf    remote-driver.properties配置适配器地址.hbase-conf-*.conf各环境hbase配置信息
   |---> driver  存放从网络获取的适配器和Hbase-client相关jar包
   |---> img     软件内使用到的图标(16*16)
   |---> jars    主程序
