@@ -1,2 +1,11 @@
-### 0.1.0-Alpha  2019·5·31
-* Alpha版本发布
+## 0.9.0-Alpha  2019·5·31 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.0-Alpha.zip)
+### 新增功能
+* Hbase数据/操作可视化
+* 提供包括Rowkey、版本号、Scan时间和各类Filter在内的高级查询
+* 提供元数据管理
+* 提供命名空间管理
+* 创建表时支持通过设置起始Rowkey和分区数的方式进行预分区
+* Hbase版本支持社区版（作者使用Ambari Hbase做的测试）和阿里云版
+* 支持v1.*
+* 支持版本热切换功能。即：不重启GUI程序的情况下，动态切换不同版本的Hbase数据库
+* 原生支持黑暗主题（致谢Jmeter）
