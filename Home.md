@@ -34,6 +34,9 @@ Hbase-GUI
   |---> img     软件内使用到的图标(16*16)
   |---> jars    主程序
 ```
+* 首次运行软件，选择相应的hbase版本时。软件会去mvnrepository.com下载Hbase-client以及依赖。根据请保证网络畅通
+* 内网环境可以选择在外网下提前下载，并拷贝到内网运行
+
 
 # 下载
 下载请转到[Release-history](https://github.com/914245697/HbaseGUI/wiki/Release-history)查看
