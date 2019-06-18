@@ -3,6 +3,7 @@
 * BUG FIX：修复创建hbase表时设置ttl和压缩方式无效的问题
 * BUG FIX：修复重新载入驱动时可能会失败的问题
 * BUG FIX：修复在windows下，登录窗体尺寸过小的问题
+* BUG FIX：修复在查询数据时，部分过滤器失效的问题
 * 功能优化：hbase配置文件、驱动、元数据和适配器等jar包存放路径改为 System.getProperty("user.home")/.hbase-gui-conf文件夹下，更新版本不再需要重新下载驱动
 
 
