@@ -1,5 +1,5 @@
 ## 0.9.1-Alpha  2019·6·19 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.1-Alpha.zip)
-### 新增功能以及Bug Fix
+### 新增功能&Bug Fix
 * BUG FIX：修复创建hbase表时设置ttl和压缩方式无效的问题
 * BUG FIX：修复重新载入驱动时可能会失败的问题
 * BUG FIX：修复在windows下，登录窗体尺寸过小的问题
