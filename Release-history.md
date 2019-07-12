@@ -1,3 +1,11 @@
+## 0.9.1-Alpha  2019·6·19 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
+### 新增功能&Bug Fix
+* BUG FIX：修复只输入前缀查询无效的问题
+* BUG FIX：修复清空表时提示错误的问题
+* BUG FIX：修改loginGUI布局方式。放弃表单布局，使用GridBagLayout布局。用来修复在Windows高分屏下，登录窗体大小异常的问题。（请原谅作者驾驭不了表单布局）
+* BUG FIX：修改在没有配置文件时，连接hbase报错不明确的问题
+* 优化调整：全局异常弹窗提示，直接展示异常栈信息
+
 ## 0.9.1-Alpha  2019·6·19 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.1-Alpha.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修复创建hbase表时设置ttl和压缩方式无效的问题
