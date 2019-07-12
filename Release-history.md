@@ -1,4 +1,4 @@
-## 0.9.1-Alpha  2019·6·19 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
+## 0.9.2-Beta  2019·7·12 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修复只输入前缀查询无效的问题
 * BUG FIX：修复清空表时提示错误的问题
