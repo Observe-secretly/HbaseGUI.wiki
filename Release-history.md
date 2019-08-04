@@ -1,3 +1,8 @@
+## 1.0.0  2019·8·05 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.0.0.zip)
+### 新增功能&Bug Fix
+* 新功能：增加对阿里云Hbase2.x版本的支持
+* 细节优化和BUG FIX
+
 ## 0.9.2-Beta  2019·7·12 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修复只输入前缀查询无效的问题
