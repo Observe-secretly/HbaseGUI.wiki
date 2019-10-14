@@ -1,3 +1,8 @@
+## 1.2.1 2019·10·15 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.1.zip)
+### 新增功能&Bug Fix
+* 新功能：增加过滤可视化列功能
+* 新功能：增加TabInfo Tab页。允许用户查询表结构详情
+
 ## 1.0.0  2019·8·05 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.0.0.zip)
 ### 新增功能&Bug Fix
 * 新功能：增加对阿里云Hbase2.x版本的支持
