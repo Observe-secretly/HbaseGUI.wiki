@@ -9,17 +9,22 @@
 下载后的driver.zip。Windows解压到`用户主目录/.hbase-gui-conf/`下。Mac用户解压到`~/.hbase-gui-conf/`下即可
 <hr>
 
-## 1.2.1 2019·10·15 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.1.zip)
+## `V 1.2.2` 2020·03·08 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.2.zip)
+### 新增功能&Bug Fix
+* BUG FIX：修改hbase-client默认Maven仓库地址为阿里云镜像仓库地址。（问题：重新从网络加载驱动时，由于之前的仓库地址变更导致下载驱动失败）
+
+
+## `V 1.2.1` 2019·10·15 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.1.zip)
 ### 新增功能&Bug Fix
 * 新功能：增加过滤可视化列功能
 * 新功能：增加TabInfo Tab页。允许用户查询表结构详情
 
-## 1.0.0  2019·8·05 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.0.0.zip)
+## `V 1.0.0`  2019·8·05 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.0.0.zip)
 ### 新增功能&Bug Fix
 * 新功能：增加对阿里云Hbase2.x版本的支持
 * 细节优化和BUG FIX
 
-## 0.9.2-Beta  2019·7·12 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
+## `V 0.9.2-Beta`  2019·7·12 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.2-Beta.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修复只输入前缀查询无效的问题
 * BUG FIX：修复清空表时提示错误的问题
@@ -27,7 +32,7 @@
 * BUG FIX：修改在没有配置文件时，连接hbase报错不明确的问题
 * 功能优化：全局异常弹窗提示，直接展示异常栈信息
 
-## 0.9.1-Alpha  2019·6·19 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.1-Alpha.zip)
+## `V 0.9.1-Alpha`  2019·6·19 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.1-Alpha.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修复创建hbase表时设置ttl和压缩方式无效的问题
 * BUG FIX：修复重新载入驱动时可能会失败的问题
@@ -36,7 +41,7 @@
 * 功能优化：hbase配置文件、驱动、元数据和适配器等jar包存放路径改为 System.getProperty("user.home")/.hbase-gui-conf文件夹下，更新版本不再需要重新下载驱动
 
 
-## 0.9.0-Alpha  2019·5·31 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.0-Alpha.zip)
+## `V 0.9.0-Alpha`  2019·5·31 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-0.9.0-Alpha.zip)
 ### 新增功能
 * Hbase数据/操作可视化
 * 提供包括Rowkey、版本号、Scan时间和各类Filter在内的高级查询
