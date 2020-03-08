@@ -1,3 +1,8 @@
+## 驱动下载
+已支持的各版本驱动，我已经打包上传到百度网盘。maven速度慢的同学可以选择更慢但是稳定的百度网盘来解决此问题
+<br>
+链接:https://pan.baidu.com/s/1HyVYtQWT851-D0s2S_sYsg  密码:rycs
+
 ## 1.2.1 2019·10·15 [下载](https://raw.githubusercontent.com/914245697/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.1.zip)
 ### 新增功能&Bug Fix
 * 新功能：增加过滤可视化列功能
