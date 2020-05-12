@@ -4,7 +4,7 @@
 ## 离线驱动下载
 已支持的各版本驱动，我已经打包上传到百度网盘。maven速度慢的同学可以选择更慢但是稳定的百度网盘来解决此问题
 <br>
-链接:https://pan.baidu.com/s/1HyVYtQWT851-D0s2S_sYsg  密码:rycs
+链接:https://pan.baidu.com/s/1r9DZExqj2RMjBogcgxCXqQ  密码:b3yv
 <hr>
 下载后的driver.zip。Windows解压到`用户主目录/.hbase-gui-conf/`下。Mac用户解压到`~/.hbase-gui-conf/`下即可
 <hr>
