@@ -9,6 +9,12 @@
 下载后的driver.zip。Windows解压到`用户主目录/.hbase-gui-conf/`下。Mac用户解压到`~/.hbase-gui-conf/`下即可
 <hr>
 
+## `V 1.2.3` 2020·05·13 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.3.zip)
+### 新增功能&Bug Fix
+* 新功能：增加了对社区版本Hbase2.X版本的支持
+* 新功能：在创建Hbase表时支持手动指定压缩类型参数
+* BUG FIX：修改了在现在Hbase依赖时，如果报错，GUI的进度条显示不准确的问题；
+
 ## `V 1.2.2` 2020·03·08 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.2.zip)
 ### 新增功能&Bug Fix
 * BUG FIX：修改hbase-client默认Maven仓库地址为阿里云镜像仓库地址。（问题：重新从网络加载驱动时，由于之前的仓库地址变更导致下载驱动失败）
