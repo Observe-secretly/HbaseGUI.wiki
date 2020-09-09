@@ -6,7 +6,9 @@
 <br>
 链接:https://pan.baidu.com/s/1r9DZExqj2RMjBogcgxCXqQ  密码:b3yv
 <hr>
-下载后的driver.zip。Windows解压到`用户主目录/.hbase-gui-conf/`下。Mac用户解压到`~/.hbase-gui-conf/`下即可
+
+下载后的driver.zip。Windows解压到 `用户主目录/.hbase-gui-conf/` 下。Mac用户解压到 `~/.hbase-gui-conf/` 下即可
+
 <hr>
 
 ## `V 1.2.3` 2020·05·13 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.3.zip)
