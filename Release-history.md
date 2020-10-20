@@ -11,7 +11,7 @@
 
 <hr>
 
-如果未翻墙可能下面的链接无法正常下载，那么请直接在源码的`SOFTWARE`目录中自行获取代码
+如果未翻墙可能下面的链接无法正常下载，那么请直接在源码的`SOFTWARE`目录中自行获取软件
 
 ## `V 1.2.3` 2020·05·13 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.3.zip)
 ### 新增功能&Bug Fix
