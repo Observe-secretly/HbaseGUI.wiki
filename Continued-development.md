@@ -10,9 +10,9 @@
 - 次要：如果你要对GUI进行修改，你需要对Swing编程有一定基础
 
 ## 2、你需要下载并按顺序编译以下三个项目
-- https://github.com/914245697/HbaseGui-driver-adapter-entity.git  适配器接口层。它定义了Swing主程序通过什么样的标准去访问HBase
-- https://github.com/914245697/HbaseGui-driver-adapter.git  适配器。通过依赖Hbase-client各版本jar包，并在适配器接口层允许的范围内提供Hbase操作能力
-- https://github.com/914245697/HbaseGUI.git Swing主程序
+- https://github.com/Observe-secretly/HbaseGui-driver-adapter-entity.git  适配器接口层。它定义了Swing主程序通过什么样的标准去访问HBase
+- https://github.com/Observe-secretly/HbaseGui-driver-adapter.git  适配器。通过依赖Hbase-client各版本jar包，并在适配器接口层允许的范围内提供Hbase操作能力。**请注意不要使用master分支的代码**
+- https://github.com/Observe-secretly/HbaseGUI.git Swing主程序
 
 之所以需要按顺序编译他们的原因是因为，它们之间是存在依赖关系的，但是这种关系不是通过Maven父子工程的方式去完成的。考虑到需要实现多版本（Hbase版本）的问题，作者必须通过单独编译并`mvn clean install`的方式把这些依赖安装到你的本地仓库。
 
