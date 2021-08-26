@@ -13,6 +13,13 @@
 
 如果未翻墙可能下面的链接无法正常下载，那么请直接在源码的`SOFTWARE`目录中自行获取软件
 
+## `V 1.2.4` 2021·06·21 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.4.zip)
+### 新增功能&Bug Fix
+* 新功能：整体UI增加滑动面板，不再因为表名或配置名过长导致界面显示混乱的问题
+* 新功能：设置元数据时，不再需要手动填写原始数据类型(避免填写不支持的类型和大小写选择时的疑惑)。改成通过下拉框选择的方式操作
+* BUG FIX：修改所有驱动版本中对Float类型支持错误的BUG
+
+
 ## `V 1.2.3` 2020·05·13 [下载](https://raw.githubusercontent.com/Observe-secretly/HbaseGUI/master/SOFTWARE/Hbase-GUI-1.2.3.zip)
 ### 新增功能&Bug Fix
 * 新功能：增加了对社区版本Hbase2.X版本的支持
